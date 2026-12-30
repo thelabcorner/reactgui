@@ -1,0 +1,19 @@
+# Single source of truth for colour. Mirrors dev.reactgui.Palette.
+# scripts/contrast.py --palette reactgui/palette.yml checks every token against both backgrounds.
+# A parity test (PaletteContrastTest) fails if code and this file diverge.
+palette:
+  text:    "#E6E6F0"   # body copy, values
+  muted:   "#9A9AB0"   # labels, secondary copy
+  faint:   "#6B6B80"   # dividers, hints (decorative only: 3.9:1)
+  primary: "#7C9CFF"   # names of interactive things
+  accent:  "#F5C26B"   # value / premium / selected  (ONE per screen)
+  success: "#5EEAA0"
+  warning: "#FF9966"
+  danger:  "#FF6B7A"
+  ink:     "#2B2B3A"   # inventory TITLES on the vanilla light-grey chest background
+  grad_b:  "#B18CFF"   # second stop of the hero gradient (grad_a = primary)
+
+# Backgrounds the text must survive on.
+backgrounds:
+  tooltip: "#100010"   # vanilla tooltip background (alpha ~94%)
+  chest:   "#C6C6C6"   # vanilla chest GUI background (titles are drawn on this)

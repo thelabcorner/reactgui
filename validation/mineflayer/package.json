@@ -1,0 +1,12 @@
+{
+  "name": "reactgui-validation-mineflayer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Mineflayer validation vehicle for ReactGUI poc-qa-docs live-validation path (disposable test servers only).",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "mineflayer": "4.39.1"
+  }
+}

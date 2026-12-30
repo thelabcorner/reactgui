@@ -1,0 +1,380 @@
+[01:36:15] [ServerMain/INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.5.1+2-LTS; Eclipse Adoptium Temurin-25.0.5.1+2) on Windows 11 10.0 (amd64)
+[01:36:15] [ServerMain/INFO]: [bootstrap] Loading Paper 26.3-278-ver/26.3@3ea487e (2026-12-23T17:38:36Z) for Minecraft 26.3
+[01:36:15] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[01:36:16] [ServerMain/INFO]: [PluginInitializerManager] Initialized 21 plugins
+[01:36:16] [ServerMain/INFO]: [PluginInitializerManager] Paper plugins (4):
+ - Chunky (1.5.123), MiniMOTD (2.2.5), PlugManX (3.2.1), ProtocolLib (5.5.0-SNAPSHOT-aeb7494)
+[01:36:16] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (17):
+ - CometFreebuild (0.1.0-SNAPSHOT), CoreProtect (25.0), Essentials (2.22.1), EssentialsChat (2.22.1), FastAsyncWorldEdit (2.16.3+44adc13), GSit (3.9.0), Geyser-Spigot (2.13.0-SNAPSHOT), ImageFrame (2026.1.7.0), Multiverse-Core (5.9.0), PlaceholderAPI (2.12.3), ReactGuiValidation (0.1.0), SkinsRestorer (15.12.7), ViaBackwards (5.12.0), ViaVersion (5.12.0), WorldEditSUI (1.8.0), WorldGuard (7.0.22+2435-44efcc1), floodgate (2.2.5-SNAPSHOT (b143-822957f))
+[01:36:20] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[01:36:20] [ServerMain/INFO]: [com.destroystokyo.paper.profile.PaperServicesDiscoveryService] Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[01:36:20] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 389.2ms
+[01:36:21] [Worker-Main-4/INFO]: Loaded 1866 advancements
+[01:36:21] [Server thread/INFO]: Starting minecraft server version 26.3
+[01:36:21] [Server thread/INFO]: Loading properties
+[01:36:21] [Server thread/INFO]: This server is running Paper version 26.3-278-ver/26.3@3ea487e (2026-12-23T17:38:36Z) (Implementing API version 26.3.build.278-stable)
+[01:36:21] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[01:36:22] [Server thread/INFO]: Using 4 threads for Netty based IO
+[01:36:22] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[01:36:22] [Server thread/INFO]: [MoonriseCommon] Paper is using 6 worker threads, 1 I/O threads
+[01:36:22] [Paper FMA initialiser/INFO]: [ca.spottedleaf.moonrise.common.util.FMA] FMA supported: true (performance test)
+[01:36:22] [Server thread/INFO]: Default game type: CREATIVE
+[01:36:22] [Server thread/INFO]: Generating keypair
+[01:36:22] [Server thread/INFO]: Starting Minecraft server on 127.0.0.1:25772
+[01:36:22] [Server thread/INFO]: Paper: Using Java compression from Velocity.
+[01:36:22] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
+[01:36:22] [Server thread/INFO]: [SpigotLibraryLoader] [CoreProtect] Loading 1 libraries... please wait
+[01:36:23] [Server thread/INFO]: [SpigotLibraryLoader] [CoreProtect] Loaded library W:\Dev\IdeaProjects\ReactGUI\validation\mineflayer\work\gate-server\libraries\org\duckdb\duckdb_jdbc\1.4.5.0\duckdb_jdbc-1.4.5.0.jar
+[01:36:23] [Server thread/INFO]: [SpigotLibraryLoader] [CometFreebuild] Loading 1 libraries... please wait
+[01:36:23] [Server thread/INFO]: [SpigotLibraryLoader] [CometFreebuild] Loaded library W:\Dev\IdeaProjects\ReactGUI\validation\mineflayer\work\gate-server\libraries\org\xerial\sqlite-jdbc\3.49.1.0\sqlite-jdbc-3.49.1.0.jar
+[01:36:23] [Server thread/INFO]: [FastAsyncWorldEdit] Loading server plugin FastAsyncWorldEdit v2.16.3+44adc13
+[01:36:23] [Server thread/INFO]: Got request to register class com.sk89q.worldedit.bukkit.BukkitServerInterface with WorldEdit [com.sk89q.worldedit.extension.platform.PlatformManager@29d69456]
+[01:36:23] [Server thread/INFO]: [ViaVersion] Loading server plugin ViaVersion v5.12.0
+[01:36:23] [Server thread/INFO]: [ViaVersion] ViaVersion 5.12.0 is now loaded. Registering protocol transformers and injecting...
+[01:36:24] [Server thread/INFO]: [ViaBackwards] Loading translations...
+[01:36:24] [Server thread/INFO]: [ViaBackwards] Registering protocols...
+[01:36:24] [Server thread/INFO]: [floodgate] Loading server plugin floodgate v2.2.5-SNAPSHOT (b143-822957f)
+[01:36:25] [Server thread/INFO]: [floodgate] Took 489ms to boot Floodgate
+[01:36:25] [Server thread/INFO]: [WorldGuard] Loading server plugin WorldGuard v7.0.22+2435-44efcc1
+[01:36:25] [Server thread/INFO]: [ProtocolLib] Loading server plugin ProtocolLib v5.5.0-SNAPSHOT-aeb7494
+[01:36:25] [Server thread/INFO]: [PlaceholderAPI] Loading server plugin PlaceholderAPI v2.12.3
+[01:36:25] [Server thread/INFO]: [ViaBackwards] Loading server plugin ViaBackwards v5.12.0
+[01:36:25] [Server thread/INFO]: [PlugManX] Loading server plugin PlugManX v3.2.1
+[01:36:25] [Server thread/INFO]: [Geyser-Spigot] Loading server plugin Geyser-Spigot v2.13.0-SNAPSHOT
+[01:36:25] [Server thread/INFO]: [Geyser-Spigot] Loading extensions...
+[01:36:25] [Server thread/INFO]: [Geyser-Spigot] Loaded 0 extension(s)
+[01:36:25] [Server thread/INFO]: [Essentials] Loading server plugin Essentials v2.22.1
+[01:36:25] [Server thread/INFO]: [WorldEditSUI] Loading server plugin WorldEditSUI v1.8.0
+[01:36:25] [Server thread/INFO]: [SkinsRestorer] Loading server plugin SkinsRestorer v15.12.7
+[01:36:25] [Server thread/INFO]: [ReactGuiValidation] Loading server plugin ReactGuiValidation v0.1.0
+[01:36:25] [Server thread/INFO]: [CoreLogging] Loading server plugin Multiverse-Core v5.9.0
+[01:36:25] [Server thread/INFO]: [MiniMOTD] Loading server plugin MiniMOTD v2.2.5
+[01:36:25] [Server thread/INFO]: [ImageFrame] Loading server plugin ImageFrame v2026.1.7.0
+[01:36:25] [Server thread/INFO]: [GSit] Loading server plugin GSit v3.9.0
+[01:36:25] [Server thread/INFO]: [EssentialsChat] Loading server plugin EssentialsChat v2.22.1
+[01:36:25] [Server thread/INFO]: [CoreProtect] Loading server plugin CoreProtect v25.0
+[01:36:25] [Server thread/INFO]: [CometFreebuild] Loading server plugin CometFreebuild v0.1.0-SNAPSHOT
+[01:36:25] [Server thread/INFO]: [Chunky] Loading server plugin Chunky v1.5.123
+[01:36:25] [Server thread/INFO]: [FastAsyncWorldEdit] Enabling FastAsyncWorldEdit v2.16.3+44adc13
+[01:36:25] [Server thread/INFO]: [com.fastasyncworldedit.core.Fawe] LZ4 Compression Binding loaded successfully
+[01:36:26] [Server thread/INFO]: [com.fastasyncworldedit.core.Fawe] ZSTD Compression Binding loaded successfully
+[01:36:26] [Server thread/INFO]: Registering commands with com.sk89q.worldedit.bukkit.BukkitServerInterface
+[01:36:26] [Server thread/INFO]: WEPIF: Using the Bukkit Permissions API.
+[01:36:26] [Server thread/INFO]: Using com.sk89q.worldedit.bukkit.adapter.impl.fawe.v26_3.PaperweightFaweAdapter as the Bukkit adapter
+[01:36:27] [Server thread/INFO]: [ProtocolLib] Enabling ProtocolLib v5.5.0-SNAPSHOT-aeb7494
+[01:36:27] [Server thread/INFO]: [PlugManX] Enabling PlugManX v3.2.1
+[01:36:27] [Server thread/INFO]: [PlugManX] ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[01:36:27] [Server thread/INFO]: [PlugManX] It seems like you're running on Paper (26.3-278-3ea487e (MC: 26.3)).
+[01:36:27] [Server thread/INFO]: [PlugManX] PlugManX Paper plugin reload support is experimental.
+[01:36:27] [Server thread/INFO]: [PlugManX] Also, if you encounter any issues, please join my discord: https://discord.gg/GxEFhVY6ff
+[01:36:27] [Server thread/INFO]: [PlugManX] Or create an issue on GitHub: https://github.com/Test-Account666/PlugManX
+[01:36:27] [Server thread/INFO]: [PlugManX] ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[01:36:27] [Server thread/INFO]: [PlugManX] You can disable this warning by setting 'showPaperWarning' to false in the config.yml
+[01:36:27] [Server thread/INFO]: [SkinsRestorer] Enabling SkinsRestorer v15.12.7
+[01:36:28] [Server thread/INFO]: [SkinsRestorer] Running on Minecraft 26.3.0.
+[01:36:28] [Server thread/INFO]: [SkinsRestorer] Floodgate skin listener registered
+[01:36:28] [Server thread/INFO]: [SkinsRestorer] Using paper join listener!
+[01:36:28] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: skinsrestorer [15.12.7]
+[01:36:28] [Server thread/INFO]: [SkinsRestorer] PlaceholderAPI expansion registered!
+[01:36:28] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[01:36:28] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[01:36:28] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[01:36:28] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[01:36:28] [Server thread/INFO]: Preparing level "world"
+[01:36:28] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
+[01:36:28] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     +===================+
+[01:36:28] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |   SkinsRestorer   |
+[01:36:28] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |-------------------|
+[01:36:28] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |  Standalone Mode  |
+[01:36:28] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     +===================+
+[01:36:28] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
+[01:36:28] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     Version: 15.12.7
+[01:36:28] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     Commit: 14fdec7
+[01:36:28] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     This is the latest version!
+[01:36:28] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
+[01:36:28] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] Do you have issues? Read our troubleshooting guide: https://skinsrestorer.net/docs/troubleshooting
+[01:36:28] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] Want to support SkinsRestorer or receive priority support? Become a supporter: https://skinsrestorer.net/pricing
+[01:36:28] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
+[01:36:28] [Server thread/INFO]: Prepared spawn area in 2 ms
+[01:36:28] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
+[01:36:28] [Server thread/INFO]: Prepared spawn area in 1 ms
+[01:36:28] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
+[01:36:28] [Server thread/INFO]: Preparing spawn area: 100%
+[01:36:28] [Server thread/INFO]: Prepared spawn area in 1 ms
+[01:36:28] [Server thread/INFO]: Done preparing level "world" (0.282s)
+[01:36:28] [Server thread/INFO]: [ViaVersion] Enabling ViaVersion v5.12.0
+[01:36:29] [Server thread/INFO]: [ViaVersion] ViaVersion detected server version: 26.3 (777)
+[01:36:29] [Server thread/INFO]: [floodgate] Enabling floodgate v2.2.5-SNAPSHOT (b143-822957f)
+[01:36:29] [Server thread/INFO]: [WorldGuard] Enabling WorldGuard v7.0.22+2435-44efcc1
+[01:36:29] [Server thread/INFO]: [WorldGuard] (world) TNT ignition is PERMITTED.
+[01:36:29] [Server thread/INFO]: [WorldGuard] (world) Lighters are PERMITTED.
+[01:36:29] [Server thread/INFO]: [WorldGuard] (world) Lava fire is PERMITTED.
+[01:36:29] [Server thread/INFO]: [WorldGuard] (world) Fire spread is UNRESTRICTED.
+[01:36:29] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world'
+[01:36:29] [Server thread/INFO]: [WorldGuard] (world_nether) TNT ignition is PERMITTED.
+[01:36:29] [Server thread/INFO]: [WorldGuard] (world_nether) Lighters are PERMITTED.
+[01:36:29] [Server thread/INFO]: [WorldGuard] (world_nether) Lava fire is PERMITTED.
+[01:36:29] [Server thread/INFO]: [WorldGuard] (world_nether) Fire spread is UNRESTRICTED.
+[01:36:29] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world_nether'
+[01:36:29] [Server thread/INFO]: [WorldGuard] (world_the_end) TNT ignition is PERMITTED.
+[01:36:29] [Server thread/INFO]: [WorldGuard] (world_the_end) Lighters are PERMITTED.
+[01:36:29] [Server thread/INFO]: [WorldGuard] (world_the_end) Lava fire is PERMITTED.
+[01:36:29] [Server thread/INFO]: [WorldGuard] (world_the_end) Fire spread is UNRESTRICTED.
+[01:36:29] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world_the_end'
+[01:36:29] [Server thread/INFO]: [WorldGuard] Loading region data...
+[01:36:29] [Server thread/WARN]: [WorldGuard] Undefined region type for region '__global__'!
+Here is what the region data looks like:
+
+	flags: {}
+
+
+[01:36:29] [Server thread/WARN]: Failed to check if server is running Folia, as WorldEdit's Folia support is missing.
+[01:36:29] [Server thread/INFO]: [PlaceholderAPI] Enabling PlaceholderAPI v2.12.3
+[01:36:29] [Server thread/INFO]: [PlaceholderAPI] Fetching available expansion information...
+[01:36:29] [Server thread/INFO]: [ViaBackwards] Enabling ViaBackwards v5.12.0
+[01:36:29] [Server thread/INFO]: [Geyser-Spigot] Enabling Geyser-Spigot v2.13.0-SNAPSHOT
+[01:36:30] [Server thread/INFO]: [Essentials] Enabling Essentials v2.22.1
+[01:36:31] [Server thread/INFO]: [Essentials] Attempting to convert old kits in config.yml to new kits.yml
+[01:36:31] [Server thread/INFO]: [Essentials] No kits found to migrate.
+[01:36:31] [Server thread/INFO]: [Essentials] No provider found for BiomeKeyProvider, but it is nullable
+[01:36:31] [Server thread/INFO]: [Essentials] Selected 1.13+ Spawn Egg Provider as the provider for SpawnEggProvider
+[01:36:31] [Server thread/INFO]: [Essentials] Selected Modern (Registry-based) PatternType Provider as the provider for PatternTypeProvider
+[01:36:31] [Server thread/INFO]: [Essentials] Selected 1.21+ InventoryView Interface ABI Provider as the provider for InventoryViewProvider
+[01:36:31] [Server thread/INFO]: [Essentials] Selected Paper Server State Provider as the provider for ServerStateProvider
+[01:36:31] [Server thread/INFO]: [Essentials] Selected Paper Material Tag Provider as the provider for MaterialTagProvider
+[01:36:31] [Server thread/INFO]: [Essentials] Selected Paper Tick Count Provider as the provider for TickCountProvider
+[01:36:31] [Server thread/INFO]: [Essentials] Selected 1.17.1+ World Info Provider as the provider for WorldInfoProvider
+[01:36:31] [Server thread/INFO]: [Essentials] Selected Paper Container Provider as the provider for ContainerProvider
+[01:36:31] [Server thread/INFO]: [Essentials] Selected Paper Serialization Provider as the provider for SerializationProvider
+[01:36:31] [Server thread/INFO]: [Essentials] Selected 1.8.3+ Spawner Item Provider as the provider for SpawnerItemProvider
+[01:36:31] [Server thread/INFO]: [Essentials] Selected 1.14+ Sign Data Provider as the provider for SignDataProvider
+[01:36:31] [Server thread/INFO]: [Essentials] Selected 1.14.4+ Persistent Data Container Provider as the provider for PersistentDataProvider
+[01:36:31] [Server thread/INFO]: [Essentials] Selected Paper Known Commands Provider as the provider for KnownCommandsProvider
+[01:36:31] [Server thread/INFO]: [Essentials] Selected Legacy Biome Name Provider as the provider for BiomeNameProvider
+[01:36:31] [Server thread/INFO]: [Essentials] Selected 1.12.2+ Player Locale Provider as the provider for PlayerLocaleProvider
+[01:36:31] [Server thread/INFO]: [Essentials] Selected Reflection Online Mode Provider as the provider for OnlineModeProvider
+[01:36:31] [Server thread/INFO]: [Essentials] Selected 1.20.6+ Potion Meta Provider as the provider for PotionMetaProvider
+[01:36:31] [Server thread/INFO]: [Essentials] Selected 1.20.5+ Banner Data Provider as the provider for BannerDataProvider
+[01:36:31] [Server thread/INFO]: [Essentials] Selected 1.12+ Spawner Block Provider as the provider for SpawnerBlockProvider
+[01:36:31] [Server thread/INFO]: [Essentials] Selected 1.21.4+ Sync Commands Provider as the provider for SyncCommandsProvider
+[01:36:31] [Server thread/INFO]: [Essentials] Selected Paper 1.13+ Tile Entity Provider as the provider for TileEntityProvider
+[01:36:31] [Server thread/INFO]: [Essentials] Selected 1.20.4+ Damage Event Provider as the provider for DamageEventProvider
+[01:36:31] [Server thread/INFO]: [Essentials] Selected 1.11+ Item Unbreakable Provider as the provider for ItemUnbreakableProvider
+[01:36:31] [Server thread/INFO]: [Essentials] Selected Reflection Formatted Command Alias Provider as the provider for FormattedCommandAliasProvider
+[01:36:31] [Server thread/INFO]: [Essentials] Loaded 49768 items from items.json.
+[01:36:31] [Server thread/INFO]: [Essentials] Using locale en_US
+[01:36:31] [Server thread/INFO]: [Essentials] ServerListPingEvent: Spigot iterator API
+[01:36:31] [Server thread/INFO]: [Essentials] Starting Metrics. Opt-out using the global bStats config.
+[01:36:31] [Server thread/INFO]: [Essentials] Using superperms-based permissions.
+[01:36:31] [Server thread/INFO]: [WorldEditSUI] Enabling WorldEditSUI v1.8.0
+[01:36:31] [Server thread/INFO]: [ReactGuiValidation] Enabling ReactGuiValidation v0.1.0
+[01:36:31] [Server thread/INFO]: [ReactGuiValidation] ReactGuiValidation example plugin enabled (disposable validation harness)
+[01:36:31] [Server thread/INFO]: [Multiverse-Core] Enabling Multiverse-Core v5.9.0
+[01:36:32] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: multiverse-core [5.9.0]
+[01:36:32] [Server thread/INFO]: [Multiverse-Core] API service loaded!
+[01:36:32] [Server thread/INFO]: [Multiverse-Core] Version 5.9.0 (API v5.9) Enabled - By dumptruckman, Rigby, fernferret, lithium3141, main--, benwoo1110 and Zax71
+[01:36:32] [Server thread/INFO]: [Multiverse-Core] Loving Multiverse-Core? Please consider supporting the project with a small donation: https://github.com/sponsors/Multiverse
+[01:36:32] [Server thread/INFO]: [MiniMOTD] Enabling MiniMOTD v2.2.5
+[01:36:32] [Server thread/INFO]: [ImageFrame] Enabling ImageFrame v2026.1.7.0
+[01:36:32] [Server thread/INFO]: [ImageFrame] ImageFrame has hooked into ViaVersion!
+[01:36:32] [Server thread/INFO]: [ImageFrame] ImageFrame has hooked into Floodgate!
+[01:36:35] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: imageframe [1.0.0]
+[01:36:35] [Server thread/INFO]: [ImageFrame] Registered ImageMapLoader imageframe:url_static
+[01:36:35] [Server thread/INFO]: [ImageFrame] Registered ImageMapLoader imageframe:url_animated
+[01:36:35] [Server thread/INFO]: [ImageFrame] Registered ImageMapLoader imageframe:url_static_overlay
+[01:36:35] [Server thread/INFO]: [ImageFrame] Registered ImageMapLoader imageframe:non_updatable_static
+[01:36:35] [Server thread/INFO]: [ImageFrame] Registered MediaLoader imageframe:gif_reader to ImageMapLoader imageframe:url_animated
+[01:36:35] [Server thread/INFO]: [ImageFrame] Registered MediaLoader imageframe:imageio to ImageMapLoader imageframe:url_static
+[01:36:35] [Server thread/INFO]: [ImageFrame] Registered MediaLoader imageframe:imageio to ImageMapLoader imageframe:url_static_overlay
+[01:36:35] [Server thread/INFO]: [ImageFrame] ImageFrame has been Enabled!
+[01:36:35] [Server thread/INFO]: [GSit] Enabling GSit v3.9.0
+[01:36:35] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: gsit [3.9.0]
+[01:36:35] [Server thread/INFO]: [WorldGuard] Registering session handler dev.geco.gsit.link.worldguard.RegionFlagHandler
+[01:36:35] [Server thread/INFO]: [GSit] The plugin was successfully enabled.
+[01:36:35] [Server thread/INFO]: [GSit] Link with PlaceholderAPI successful!
+[01:36:35] [Server thread/INFO]: [GSit] Link with WorldGuard successful!
+[01:36:35] [Server thread/INFO]: [EssentialsChat] Enabling EssentialsChat v2.22.1
+[01:36:35] [Server thread/INFO]: [EssentialsChat] Starting Metrics. Opt-out using the global bStats config.
+[01:36:35] [Server thread/INFO]: [CoreProtect] Enabling CoreProtect v25.0
+[01:36:36] [Server thread/INFO]: [CoreProtect] CoreProtect Community Edition has been successfully enabled! 
+[01:36:36] [Server thread/INFO]: [CoreProtect] Using DuckDB for data storage.
+[01:36:36] [Server thread/INFO]: --------------------
+[01:36:36] [Server thread/INFO]: [CoreProtect] Enjoy CoreProtect? Join our Discord!
+[01:36:36] [Server thread/INFO]: [CoreProtect] Discord: www.coreprotect.net/discord/
+[01:36:36] [Server thread/INFO]: --------------------
+[01:36:36] [Server thread/INFO]: [CometFreebuild] Enabling CometFreebuild v0.1.0-SNAPSHOT
+[01:36:36] [Server thread/INFO]: [CometFreebuild] LuckPerms not present: using Bukkit permission attachments only (fail-soft).
+[01:36:36] [Server thread/INFO]: [CometFreebuild] CoreProtect CE 25.0 verified (API 13): read-only inspect available; player rollback remains disabled (fail-closed).
+[01:36:36] [Server thread/INFO]: [CometFreebuild] Editor provenance journal: deferred registration pending (WorldEdit/FAWE may enable after Comet).
+[01:36:36] [Server thread/INFO]: [NBTAPI] [NBTAPI] Found Minecraft: 26.3.build.278! Trying to find NMS support
+[01:36:36] [Server thread/INFO]: [NBTAPI] [NBTAPI] NMS support 'MC26_3' loaded!
+[01:36:36] [Server thread/INFO]: [NBTAPI] [NBTAPI] Using the plugin 'CometFreebuild' to create a bStats instance!
+[01:36:36] [Server thread/INFO]: [CometFreebuild] Comet AntiXploit (embedded PanillaX-lineage protection, v26_3) active inside CometFreebuild: packet/NBT protection on; per-check ELO bypass policy applies (CRITICAL never bypassable; staff manual bypass only). Config: antixploit.yml in Comet data folder.
+[01:36:36] [Server thread/INFO]: [CometFreebuild] Comet persistent review database ready
+[01:36:36] [Server thread/INFO]: [Chunky] Enabling Chunky v1.5.123
+[01:36:36] [Server thread/INFO]: [spark] Starting background profiler...
+[01:36:36] [Server thread/INFO]: [spark] The async-profiler engine is not supported for your os/arch (windows11/amd64), so the built-in Java engine will be used instead.
+[01:36:36] [Server thread/INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+[01:36:36] [Server thread/INFO]: 0 placeholder hook(s) registered!
+[01:36:36] [Server thread/INFO]: [Geyser-Spigot] ******************************************
+[01:36:36] [Server thread/INFO]: [Geyser-Spigot] 
+[01:36:36] [Server thread/INFO]: [Geyser-Spigot] Loading Geyser version 2.13.0-b1359 (git-master-1e292fe)
+[01:36:36] [Server thread/INFO]: [Geyser-Spigot] 
+[01:36:36] [Server thread/INFO]: [Geyser-Spigot] ******************************************
+[01:36:38] [Server thread/INFO]: [Geyser-Spigot] Registered 199 custom block overrides.
+[01:36:38] [Server thread/INFO]: [Geyser-Spigot] Registered 2 custom block item overrides.
+[01:36:38] [Server thread/INFO]: [Geyser-Spigot] Registered 7 custom blocks.
+[01:36:40] [Server thread/INFO]: [Geyser-Spigot] Registered 1 custom items
+[01:36:40] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] Running STUN discovery through stun.cloudflare.com:3478 on udp/19132
+[01:36:40] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] Running STUN discovery through stun.l.google.com:19302 on udp/19132
+[01:36:40] [Server thread/INFO]: [Geyser-Spigot] Built-in signaling started on http://0.0.0.0:19132
+[01:36:40] [Server thread/INFO]: [Geyser-Spigot] Done (3.789s)! Run /geyser help for help!
+[01:36:40] [Server thread/INFO]: Starting remote control listener
+[01:36:40] [Server thread/INFO]: Thread RCON Listener started
+[01:36:40] [Server thread/INFO]: RCON running on 127.0.0.1:25872
+[01:36:40] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[01:36:40] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[01:36:40] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[01:36:40] [Server thread/INFO]: Running delayed init tasks
+[01:36:40] [Craft Scheduler Thread - 0 - Essentials/INFO]: [Essentials] Fetching version information...
+[01:36:40] [Craft Scheduler Thread - 2 - ViaVersion/INFO]: [ViaVersion] Finished mapping loading, shutting down loader executor.
+[01:36:40] [Server thread/INFO]: [com.fastasyncworldedit.bukkit.regions.WorldGuardFeature] Plugin 'WorldGuard' found. Using it now.
+[01:36:40] [Server thread/INFO]: [com.fastasyncworldedit.bukkit.FaweBukkit] Attempting to use plugin 'WorldGuard'
+[01:36:40] [Server thread/INFO]: [CoreProtect] FastAsyncWorldEdit logging successfully initialized.
+[01:36:40] [Server thread/INFO]: [CometFreebuild] Editor provenance journal active (WorldEdit/FAWE sessions observed). attempt=0
+[01:36:40] [Server thread/INFO]: [CometFreebuild] Keno economy: EssentialsX direct API
+[01:36:40] [Server thread/INFO]: [CometFreebuild] Keno economy ready: EssentialsX
+[01:36:40] [Server thread/INFO]: [CometFreebuild] Keno draw #3 ready (state betting).
+[01:36:40] [Server thread/WARN]: [Geyser-Spigot] You are using an outdated version of ViaVersion; please download the newest version from https://ci.viaversion.com/job/ViaVersion/
+[01:36:40] [Server thread/INFO]: Done (26.529s)! For help, type "help"
+[01:36:40] [Craft Scheduler Thread - 2 - ImageFrame/INFO]: [ImageFrame] Data loading completed! Loaded 0 ImageMaps!
+[01:36:41] [Server thread/INFO]: Draw #3 closed. Commitment 196ccc58c80a... — balls drawing now.
+[01:36:41] [ForkJoinPool.commonPool-worker-9/INFO]: [MiniMOTD] There is an update available for MiniMOTD!
+[01:36:41] [ForkJoinPool.commonPool-worker-9/INFO]: [MiniMOTD] This server is running version v2.2.5, which is 2 versions outdated.
+[01:36:41] [ForkJoinPool.commonPool-worker-9/INFO]: [MiniMOTD] Download the latest version, v2.4.0 from Modrinth at the link below:
+[01:36:41] [ForkJoinPool.commonPool-worker-9/INFO]: [MiniMOTD] https://modrinth.com/plugin/minimotd
+[01:36:41] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.cloudflare.com:3478 maps this host to 68.184.192.89:19132
+[01:36:41] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.l.google.com:19302 maps this host to 68.184.192.89:19132
+[01:36:42] [User Authenticator #0/INFO]: UUID of player RgGate11824 is 0cb10e03-f708-34f4-b391-14c0d4d32716
+[01:36:43] [Server thread/INFO]: System chat: RgGate11824 joined the game
+[01:36:43] [Server thread/INFO]: RgGate11824[/127.0.0.1:4432] logged in with entity id 74 at ([minecraft:overworld]-3.5, -60.0, 4.5)
+[01:36:43] [Server thread/INFO]: RgGate11824 issued server command: /rgx-give
+[01:36:43] [Server thread/INFO]: System chat: RgGate11824 has made the advancement [Diamonds!]
+[01:36:43] [Server thread/INFO]: RgGate11824 issued server command: /rgx-give
+[01:36:44] [Server thread/INFO]: RgGate11824 issued server command: /rgx-open
+[01:36:44] [Server thread/INFO]: RgGate11824 issued server command: /rgx-dump
+[01:36:44] [Server thread/INFO]: [ReactGuiValidation] RGXDUMP top0=PAPERx7[RGXTOP7] top1=PAPERx3[RGXTOP3] top2=empty top3=empty cursor=empty hotbar0=DIAMONDx1[RGXDIA] hotbar1=empty offhand=empty sessions=1 rev=0 opens=1
+[01:36:50] [Server thread/INFO]: RgGate11824 issued server command: /rgx-burst
+[01:36:50] [Server thread/INFO]: [ReactGuiValidation] RGXBURST applied=50 tick=199 opensDelta=0 baseTick=198
+[01:36:51] [Server thread/INFO]: System chat: RgGate11824 was slain by Zombie
+[01:36:51] [Server thread/INFO]: RgGate11824 issued server command: /rgx-dump
+[01:36:51] [Server thread/INFO]: [ReactGuiValidation] RGXDUMP not-open cursor=empty hotbar0=empty hotbar1=empty offhand=empty sessions=0 rev=0 opens=1
+[01:36:57] [Server thread/INFO]: System chat: RgGate11824 was slain by Zombie
+[01:36:57] [Server thread/INFO]: RgGate11824 lost connection: Disconnected
+[01:36:57] [Server thread/INFO]: System chat: RgGate11824 left the game
+[01:36:58] [User Authenticator #1/INFO]: UUID of player RgGate27983 is 73126a25-aa93-349c-936d-e824f790eb29
+[01:36:58] [Server thread/INFO]: System chat: RgGate27983 joined the game
+[01:36:58] [Server thread/INFO]: RgGate27983[/127.0.0.1:5990] logged in with entity id 87 at ([minecraft:overworld]-4.5, -60.0, -4.5)
+[01:36:58] [Server thread/INFO]: RgGate27983 issued server command: /rgx-give
+[01:36:58] [Server thread/INFO]: System chat: RgGate27983 has made the advancement [Diamonds!]
+[01:36:58] [Server thread/INFO]: RgGate27983 issued server command: /rgx-hub
+[01:36:59] [Server thread/INFO]: RgGate27983 issued server command: /rgx-dump
+[01:36:59] [Server thread/INFO]: [ReactGuiValidation] RGXDUMP top0=PAPERx7[RGXHUB7] top1=empty top2=empty top3=empty cursor=empty hotbar0=DIAMONDx1[RGXDIA] hotbar1=empty offhand=empty sessions=1 rev=0 opens=2
+[01:37:05] [Server thread/INFO]: System chat: RgGate27983 was blown up by Creeper
+[01:37:05] [Server thread/INFO]: RgGate27983 issued server command: /rgx-dump
+[01:37:05] [Server thread/INFO]: [ReactGuiValidation] RGXDUMP not-open cursor=empty hotbar0=empty hotbar1=empty offhand=empty sessions=0 rev=0 opens=2
+[01:37:12] [Server thread/INFO]: System chat: RgGate27983 was slain by Zombie
+[01:37:12] [Server thread/INFO]: RgGate27983 issued server command: /rgx-dump
+[01:37:12] [Server thread/INFO]: [ReactGuiValidation] RGXDUMP not-open cursor=empty hotbar0=empty hotbar1=empty offhand=empty sessions=0 rev=0 opens=2
+[01:37:19] [Server thread/INFO]: RgGate27983 issued server command: /rgx-dump
+[01:37:19] [Server thread/INFO]: [ReactGuiValidation] RGXDUMP not-open cursor=empty hotbar0=empty hotbar1=empty offhand=empty sessions=0 rev=0 opens=2
+[01:37:22] [Server thread/INFO]: System chat: RgGate27983 was slain by Zombie
+[01:37:25] [Server thread/INFO]: RgGate27983 lost connection: Disconnected
+[01:37:25] [Server thread/INFO]: System chat: RgGate27983 left the game
+[01:37:25] [User Authenticator #2/INFO]: UUID of player RgGateLateA is b0c7023d-cc62-3a4d-a1d1-a398c69779d2
+[01:37:26] [Server thread/INFO]: System chat: RgGateLateA joined the game
+[01:37:26] [Server thread/INFO]: RgGateLateA[/127.0.0.1:1279] logged in with entity id 103 at ([minecraft:overworld]-2.5, -60.0, 2.5)
+[01:37:26] [Server thread/INFO]: RgGateLateA issued server command: /rgx-give
+[01:37:26] [Server thread/INFO]: System chat: RgGateLateA has made the advancement [Diamonds!]
+[01:37:26] [Server thread/INFO]: RgGateLateA issued server command: /rgx-hub
+[01:37:27] [Server thread/INFO]: [ReactGuiValidation] RGXNAV navigate player=RgGateLateA screen=live
+[01:37:27] [Server thread/INFO]: RgGateLateA issued server command: /rgx-advance
+[01:37:27] [Server thread/INFO]: [ReactGuiValidation] RGXADVANCE rev=1 by=RgGateLateA
+[01:37:28] [Server thread/INFO]: RgGateLateA issued server command: /rgx-advance
+[01:37:28] [Server thread/INFO]: [ReactGuiValidation] RGXADVANCE rev=2 by=RgGateLateA
+[01:37:28] [Server thread/INFO]: RgGateLateA issued server command: /rgx-dump
+[01:37:28] [Server thread/INFO]: [ReactGuiValidation] RGXDUMP top0=PAPERx2[RGXLIVE2] top1=empty top2=empty top3=empty cursor=empty hotbar0=DIAMONDx1[RGXDIA] hotbar1=empty offhand=empty sessions=1 rev=2 opens=4
+[01:37:33] [Server thread/INFO]: System chat: RgGateLateA was slain by Zombie
+[01:37:34] [User Authenticator #3/INFO]: UUID of player RgGateLateB is 13a06ca8-6d42-3d9b-b784-cfe217e2aea6
+[01:37:35] [Server thread/INFO]: System chat: RgGateLateB joined the game
+[01:37:35] [Server thread/INFO]: RgGateLateB[/127.0.0.1:12967] logged in with entity id 112 at ([minecraft:overworld]-0.5, -60.0, 7.5)
+[01:37:35] [Server thread/INFO]: RgGateLateB issued server command: /rgx-give
+[01:37:35] [Server thread/INFO]: System chat: RgGateLateB has made the advancement [Diamonds!]
+[01:37:35] [Server thread/INFO]: RgGateLateB issued server command: /rgx-hub
+[01:37:36] [Server thread/INFO]: [ReactGuiValidation] RGXNAV navigate player=RgGateLateB screen=live
+[01:37:36] [Server thread/INFO]: RgGateLateB issued server command: /rgx-dump
+[01:37:36] [Server thread/INFO]: [ReactGuiValidation] RGXDUMP top0=PAPERx2[RGXLIVE2] top1=empty top2=empty top3=empty cursor=empty hotbar0=DIAMONDx1[RGXDIA] hotbar1=empty offhand=empty sessions=1 rev=2 opens=6
+[01:37:40] [Server thread/INFO]: System chat: RgGateLateA was slain by Slime
+[01:37:42] [Server thread/INFO]: RgGateLateA issued server command: /rgx-dump
+[01:37:42] [Server thread/INFO]: [ReactGuiValidation] RGXDUMP not-open cursor=empty hotbar0=empty hotbar1=empty offhand=empty sessions=1 rev=2 opens=6
+[01:37:45] [Server thread/INFO]: System chat: RgGateLateB was slain by Slime
+[01:37:47] [Server thread/INFO]: System chat: RgGateLateA was slain by Slime
+[01:37:48] [Server thread/INFO]: Draw #4 closed. Commitment c25946ee51a2... — balls drawing now.
+[01:37:48] [Server thread/INFO]: RgGateLateA lost connection: Disconnected
+[01:37:48] [Server thread/INFO]: System chat: RgGateLateA left the game
+[01:37:48] [Server thread/INFO]: RgGateLateB lost connection: Disconnected
+[01:37:48] [Server thread/INFO]: System chat: RgGateLateB left the game
+[01:37:49] [User Authenticator #4/INFO]: UUID of player RgGate29223 is 9d9f245c-0ad0-3d0e-8cbf-449f79cb0868
+[01:37:49] [Server thread/INFO]: System chat: RgGate29223 joined the game
+[01:37:49] [Server thread/INFO]: RgGate29223[/127.0.0.1:62696] logged in with entity id 118 at ([minecraft:overworld]6.5, -60.0, 9.5)
+[01:37:49] [Server thread/INFO]: RgGate29223 issued server command: /rgx-give
+[01:37:49] [Server thread/INFO]: System chat: RgGate29223 has made the advancement [Diamonds!]
+[01:37:49] [Server thread/INFO]: RgGate29223 issued server command: /rgx-ticket
+[01:37:50] [Server thread/INFO]: RgGate29223 issued server command: /rgx-dump
+[01:37:50] [Server thread/INFO]: [ReactGuiValidation] RGXDUMP top0=DIAMONDx7[RGXCAUGHT7] top1=EMERALDx12[RGXDRAWN12] top2=RED_DYEx23[RGXYOURS23] top3=RED_DYEx20[RGXMISSED20] cursor=empty hotbar0=DIAMONDx1[RGXDIA] hotbar1=empty offhand=empty sessions=1 rev=2 opens=7
+[01:37:53] [Server thread/INFO]: System chat: RgGate29223 was slain by Slime
+[01:37:56] [Server thread/INFO]: RgGate29223 lost connection: Disconnected
+[01:37:56] [Server thread/INFO]: System chat: RgGate29223 left the game
+[01:37:57] [User Authenticator #5/INFO]: UUID of player RgGate51622 is f064ebcd-dde6-34fb-a94b-8eefac995248
+[01:37:57] [Server thread/INFO]: System chat: RgGate51622 joined the game
+[01:37:57] [Server thread/INFO]: RgGate51622[/127.0.0.1:62610] logged in with entity id 122 at ([minecraft:overworld]-0.5, -60.0, -0.5)
+[01:37:57] [Server thread/INFO]: RgGate51622 issued server command: /rgx-give
+[01:37:57] [Server thread/INFO]: System chat: RgGate51622 has made the advancement [Diamonds!]
+[01:37:57] [Server thread/INFO]: RgGate51622 issued server command: /rgx-open
+[01:37:58] [Server thread/INFO]: RgGate51622 issued server command: /rgx-dump
+[01:37:58] [Server thread/INFO]: [ReactGuiValidation] RGXDUMP top0=PAPERx7[RGXTOP7] top1=PAPERx3[RGXTOP3] top2=empty top3=empty cursor=empty hotbar0=DIAMONDx1[RGXDIA] hotbar1=empty offhand=empty sessions=1 rev=2 opens=8
+[01:38:01] [Server thread/INFO]: System chat: RgGate51622 was slain by Slime
+[01:38:04] [Server thread/INFO]: RgGate51622 lost connection: Disconnected
+[01:38:04] [Server thread/INFO]: System chat: RgGate51622 left the game
+[01:38:05] [User Authenticator #6/INFO]: UUID of player RgGate98339 is 28b8e9e8-53d2-3e48-b48f-075fc9987f37
+[01:38:05] [Server thread/INFO]: System chat: RgGate98339 joined the game
+[01:38:05] [Server thread/INFO]: RgGate98339[/127.0.0.1:3953] logged in with entity id 127 at ([minecraft:overworld]4.5, -60.0, -0.5)
+[01:38:05] [Server thread/INFO]: RgGate98339 issued server command: /rgx-give
+[01:38:05] [Server thread/INFO]: System chat: RgGate98339 has made the advancement [Diamonds!]
+[01:38:05] [Server thread/INFO]: RgGate98339 issued server command: /rgx-open
+[01:38:06] [Server thread/INFO]: RgGate98339 issued server command: /rgx-dump
+[01:38:06] [Server thread/INFO]: [ReactGuiValidation] RGXDUMP top0=PAPERx7[RGXTOP7] top1=PAPERx3[RGXTOP3] top2=empty top3=empty cursor=empty hotbar0=DIAMONDx1[RGXDIA] hotbar1=empty offhand=empty sessions=1 rev=2 opens=9
+[01:38:11] [Server thread/INFO]: System chat: RgGate98339 was slain by Slime
+[01:38:12] [Server thread/INFO]: RgGate98339 lost connection: Disconnected
+[01:38:12] [Server thread/INFO]: System chat: RgGate98339 left the game
+[01:38:13] [User Authenticator #7/INFO]: UUID of player RgGate1187 is f1e57d2a-e213-3f59-831e-4c6b8ea36584
+[01:38:13] [Server thread/INFO]: System chat: RgGate1187 joined the game
+[01:38:13] [Server thread/INFO]: RgGate1187[/127.0.0.1:36064] logged in with entity id 132 at ([minecraft:overworld]5.5, -60.0, 5.5)
+[01:38:13] [Server thread/INFO]: RgGate1187 issued server command: /rgx-give
+[01:38:13] [Server thread/INFO]: System chat: RgGate1187 has made the advancement [Diamonds!]
+[01:38:13] [Server thread/INFO]: RgGate1187 issued server command: /rgx-open
+[01:38:14] [Server thread/INFO]: RgGate1187 issued server command: /rgx-dump
+[01:38:14] [Server thread/INFO]: [ReactGuiValidation] RGXDUMP top0=PAPERx7[RGXTOP7] top1=PAPERx3[RGXTOP3] top2=empty top3=empty cursor=empty hotbar0=DIAMONDx1[RGXDIA] hotbar1=empty offhand=empty sessions=1 rev=2 opens=10
+[01:38:18] [Server thread/INFO]: System chat: RgGate1187 was slain by Slime
+[01:38:20] [Server thread/INFO]: RgGate1187 lost connection: Disconnected
+[01:38:20] [Server thread/INFO]: System chat: RgGate1187 left the game
+[01:38:21] [User Authenticator #8/INFO]: UUID of player RgGate11180 is fb2e1d5d-ba82-3a1d-a503-140090057952
+[01:38:21] [Server thread/INFO]: System chat: RgGate11180 joined the game
+[01:38:21] [Server thread/INFO]: RgGate11180[/127.0.0.1:41721] logged in with entity id 139 at ([minecraft:overworld]-7.5, -60.0, -0.5)
+[01:38:21] [Server thread/INFO]: RgGate11180 issued server command: /rgx-give
+[01:38:21] [Server thread/INFO]: System chat: RgGate11180 has made the advancement [Diamonds!]
+[01:38:21] [Server thread/INFO]: RgGate11180 issued server command: /rgx-open
+[01:38:22] [Server thread/INFO]: RgGate11180 issued server command: /rgx-dump
+[01:38:22] [Server thread/INFO]: [ReactGuiValidation] RGXDUMP top0=PAPERx7[RGXTOP7] top1=PAPERx3[RGXTOP3] top2=empty top3=empty cursor=empty hotbar0=DIAMONDx1[RGXDIA] hotbar1=empty offhand=empty sessions=1 rev=2 opens=11
+[01:38:29] [Server thread/INFO]: RgGate11180 lost connection: Disconnected
+[01:38:29] [Server thread/INFO]: System chat: RgGate11180 left the game

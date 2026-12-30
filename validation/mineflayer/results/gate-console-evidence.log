@@ -1,0 +1,46 @@
+[01:41:12 INFO]: [ReactGuiValidation] RGXDUMP top0=PAPERx7[RGXTOP7] top1=PAPERx3[RGXTOP3] top2=empty top3=empty cursor=empty hotbar0=DIAMONDx1[RGXDIA] hotbar1=empty offhand=empty sessions=1 rev=0 opens=1
+[01:41:18 INFO]: [ReactGuiValidation] RGXBURST applied=50 tick=204 opensDelta=0 baseTick=203
+[01:41:19 INFO]: [ReactGuiValidation] RGXDUMP top0=PAPERx50[RGXBURST50] top1=PAPERx3[RGXTOP3] top2=empty top3=empty cursor=empty hotbar0=DIAMONDx1[RGXDIA] hotbar1=empty offhand=empty sessions=1 rev=0 opens=1
+[01:41:27 INFO]: [ReactGuiValidation] RGXDUMP top0=PAPERx7[RGXHUB7] top1=empty top2=empty top3=empty cursor=empty hotbar0=DIAMONDx1[RGXDIA] hotbar1=empty offhand=empty sessions=1 rev=0 opens=2
+[01:41:33 INFO]: [ReactGuiValidation] RGXDUMP not-open cursor=empty hotbar0=empty hotbar1=empty offhand=empty sessions=0 rev=0 opens=2
+[01:41:40 INFO]: [ReactGuiValidation] RGXDUMP not-open cursor=empty hotbar0=empty hotbar1=empty offhand=empty sessions=0 rev=0 opens=2
+[01:41:47 INFO]: [ReactGuiValidation] RGXDUMP not-open cursor=empty hotbar0=empty hotbar1=empty offhand=empty sessions=0 rev=0 opens=2
+[01:41:54 INFO]: [ReactGuiValidation] RGXNAV navigate player=RgGateLateA screen=live
+[01:41:55 INFO]: [ReactGuiValidation] RGXADVANCE rev=1 by=RgGateLateA
+[01:41:55 INFO]: [ReactGuiValidation] RGXADVANCE rev=2 by=RgGateLateA
+[01:41:56 INFO]: [ReactGuiValidation] RGXDUMP top0=PAPERx2[RGXLIVE2] top1=empty top2=empty top3=empty cursor=empty hotbar0=DIAMONDx1[RGXDIA] hotbar1=empty offhand=empty sessions=1 rev=2 opens=4
+[01:42:03 INFO]: [ReactGuiValidation] RGXNAV navigate player=RgGateLateB screen=live
+[01:42:04 INFO]: [ReactGuiValidation] RGXDUMP top0=PAPERx2[RGXLIVE2] top1=empty top2=empty top3=empty cursor=empty hotbar0=DIAMONDx1[RGXDIA] hotbar1=empty offhand=empty sessions=2 rev=2 opens=6
+[01:42:10 INFO]: [ReactGuiValidation] RGXDUMP not-open cursor=empty hotbar0=empty hotbar1=empty offhand=empty sessions=0 rev=2 opens=6
+[01:42:18 INFO]: [ReactGuiValidation] RGXDUMP top0=DIAMONDx7[RGXCAUGHT7] top1=EMERALDx12[RGXDRAWN12] top2=RED_DYEx23[RGXYOURS23] top3=RED_DYEx20[RGXMISSED20] cursor=empty hotbar0=DIAMONDx1[RGXDIA] hotbar1=empty offhand=empty sessions=1 rev=2 opens=7
+[01:42:26 INFO]: [ReactGuiValidation] RGXDUMP top0=PAPERx7[RGXTOP7] top1=PAPERx3[RGXTOP3] top2=empty top3=empty cursor=empty hotbar0=DIAMONDx1[RGXDIA] hotbar1=empty offhand=empty sessions=1 rev=2 opens=8
+[01:42:34 INFO]: [ReactGuiValidation] RGXDUMP top0=PAPERx7[RGXTOP7] top1=PAPERx3[RGXTOP3] top2=empty top3=empty cursor=empty hotbar0=DIAMONDx1[RGXDIA] hotbar1=empty offhand=empty sessions=1 rev=2 opens=9
+[01:42:42 INFO]: [ReactGuiValidation] RGXDUMP top0=PAPERx7[RGXTOP7] top1=PAPERx3[RGXTOP3] top2=empty top3=empty cursor=empty hotbar0=DIAMONDx1[RGXDIA] hotbar1=empty offhand=empty sessions=1 rev=2 opens=10
+[01:42:50 INFO]: [ReactGuiValidation] RGXDUMP top0=PAPERx7[RGXTOP7] top1=PAPERx3[RGXTOP3] top2=empty top3=empty cursor=empty hotbar0=DIAMONDx1[RGXDIA] hotbar1=empty offhand=empty sessions=1 rev=2 opens=11
+[01:42:58 INFO]: [ReactGuiValidation] RGXDUMP top0=PAPERx7[RGXTOP7] top1=PAPERx3[RGXTOP3] top2=empty top3=empty cursor=empty hotbar0=DIAMONDx1[RGXDIA] hotbar1=empty offhand=empty sessions=1 rev=2 opens=12
+[01:43:07 INFO]: [ReactGuiValidation] RGXSESSIONS count=2 rev=2
+[01:43:08 INFO]: [ReactGuiValidation] RGXSESSIONS count=1 rev=2
+[01:43:09 INFO]: [ReactGuiValidation] RGXSESSIONS count=1 rev=2
+[01:41:12] [Server thread/INFO]: [ReactGuiValidation] RGXDUMP top0=PAPERx7[RGXTOP7] top1=PAPERx3[RGXTOP3] top2=empty top3=empty cursor=empty hotbar0=DIAMONDx1[RGXDIA] hotbar1=empty offhand=empty sessions=1 rev=0 opens=1
+[01:41:18] [Server thread/INFO]: [ReactGuiValidation] RGXBURST applied=50 tick=204 opensDelta=0 baseTick=203
+[01:41:19] [Server thread/INFO]: [ReactGuiValidation] RGXDUMP top0=PAPERx50[RGXBURST50] top1=PAPERx3[RGXTOP3] top2=empty top3=empty cursor=empty hotbar0=DIAMONDx1[RGXDIA] hotbar1=empty offhand=empty sessions=1 rev=0 opens=1
+[01:41:27] [Server thread/INFO]: [ReactGuiValidation] RGXDUMP top0=PAPERx7[RGXHUB7] top1=empty top2=empty top3=empty cursor=empty hotbar0=DIAMONDx1[RGXDIA] hotbar1=empty offhand=empty sessions=1 rev=0 opens=2
+[01:41:33] [Server thread/INFO]: [ReactGuiValidation] RGXDUMP not-open cursor=empty hotbar0=empty hotbar1=empty offhand=empty sessions=0 rev=0 opens=2
+[01:41:40] [Server thread/INFO]: [ReactGuiValidation] RGXDUMP not-open cursor=empty hotbar0=empty hotbar1=empty offhand=empty sessions=0 rev=0 opens=2
+[01:41:47] [Server thread/INFO]: [ReactGuiValidation] RGXDUMP not-open cursor=empty hotbar0=empty hotbar1=empty offhand=empty sessions=0 rev=0 opens=2
+[01:41:54] [Server thread/INFO]: [ReactGuiValidation] RGXNAV navigate player=RgGateLateA screen=live
+[01:41:55] [Server thread/INFO]: [ReactGuiValidation] RGXADVANCE rev=1 by=RgGateLateA
+[01:41:55] [Server thread/INFO]: [ReactGuiValidation] RGXADVANCE rev=2 by=RgGateLateA
+[01:41:56] [Server thread/INFO]: [ReactGuiValidation] RGXDUMP top0=PAPERx2[RGXLIVE2] top1=empty top2=empty top3=empty cursor=empty hotbar0=DIAMONDx1[RGXDIA] hotbar1=empty offhand=empty sessions=1 rev=2 opens=4
+[01:42:03] [Server thread/INFO]: [ReactGuiValidation] RGXNAV navigate player=RgGateLateB screen=live
+[01:42:04] [Server thread/INFO]: [ReactGuiValidation] RGXDUMP top0=PAPERx2[RGXLIVE2] top1=empty top2=empty top3=empty cursor=empty hotbar0=DIAMONDx1[RGXDIA] hotbar1=empty offhand=empty sessions=2 rev=2 opens=6
+[01:42:10] [Server thread/INFO]: [ReactGuiValidation] RGXDUMP not-open cursor=empty hotbar0=empty hotbar1=empty offhand=empty sessions=0 rev=2 opens=6
+[01:42:18] [Server thread/INFO]: [ReactGuiValidation] RGXDUMP top0=DIAMONDx7[RGXCAUGHT7] top1=EMERALDx12[RGXDRAWN12] top2=RED_DYEx23[RGXYOURS23] top3=RED_DYEx20[RGXMISSED20] cursor=empty hotbar0=DIAMONDx1[RGXDIA] hotbar1=empty offhand=empty sessions=1 rev=2 opens=7
+[01:42:26] [Server thread/INFO]: [ReactGuiValidation] RGXDUMP top0=PAPERx7[RGXTOP7] top1=PAPERx3[RGXTOP3] top2=empty top3=empty cursor=empty hotbar0=DIAMONDx1[RGXDIA] hotbar1=empty offhand=empty sessions=1 rev=2 opens=8
+[01:42:34] [Server thread/INFO]: [ReactGuiValidation] RGXDUMP top0=PAPERx7[RGXTOP7] top1=PAPERx3[RGXTOP3] top2=empty top3=empty cursor=empty hotbar0=DIAMONDx1[RGXDIA] hotbar1=empty offhand=empty sessions=1 rev=2 opens=9
+[01:42:42] [Server thread/INFO]: [ReactGuiValidation] RGXDUMP top0=PAPERx7[RGXTOP7] top1=PAPERx3[RGXTOP3] top2=empty top3=empty cursor=empty hotbar0=DIAMONDx1[RGXDIA] hotbar1=empty offhand=empty sessions=1 rev=2 opens=10
+[01:42:50] [Server thread/INFO]: [ReactGuiValidation] RGXDUMP top0=PAPERx7[RGXTOP7] top1=PAPERx3[RGXTOP3] top2=empty top3=empty cursor=empty hotbar0=DIAMONDx1[RGXDIA] hotbar1=empty offhand=empty sessions=1 rev=2 opens=11
+[01:42:58] [Server thread/INFO]: [ReactGuiValidation] RGXDUMP top0=PAPERx7[RGXTOP7] top1=PAPERx3[RGXTOP3] top2=empty top3=empty cursor=empty hotbar0=DIAMONDx1[RGXDIA] hotbar1=empty offhand=empty sessions=1 rev=2 opens=12
+[01:43:07] [Server thread/INFO]: [ReactGuiValidation] RGXSESSIONS count=2 rev=2
+[01:43:08] [Server thread/INFO]: [ReactGuiValidation] RGXSESSIONS count=1 rev=2
+[01:43:09] [Server thread/INFO]: [ReactGuiValidation] RGXSESSIONS count=1 rev=2

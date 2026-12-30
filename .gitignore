@@ -1,0 +1,13 @@
+# Build output
+target/
+validation/mineflayer/example-plugin/build/
+
+# Node dependencies + disposable server workdirs
+node_modules/
+validation/mineflayer/work/
+
+# IDE / misc
+.idea/
+*.iml
+hs_err_pid*
+replay_pid*

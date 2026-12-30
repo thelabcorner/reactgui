@@ -1,0 +1,33 @@
+name: ReactGuiValidation
+version: '0.1.0'
+main: dev.reactgui.validation.ReactGuiExamplePlugin
+api-version: '26.3'
+description: Disposable ReactGUI validation harness plugin (ping, pentest screen, live-gate cells)
+commands:
+  rgx-ping:
+    description: Validation join-confirm ping (responds with pong)
+    usage: /rgx-ping
+  rgx-open:
+    description: Open the pentest screen (EventContainmentListener-guarded)
+    usage: /rgx-open
+  rgx-give:
+    description: Give distinctive pentest items (hotbar0 RGXDIA, cursor RGXCURSOR)
+    usage: /rgx-give
+  rgx-dump:
+    description: Print RGXDUMP inventory summary to chat and server console
+    usage: /rgx-dump
+  rgx-hub:
+    description: Open hub screen (slot0 navigates to live)
+    usage: /rgx-hub
+  rgx-ticket:
+    description: Open four-state ticket-result board
+    usage: /rgx-ticket
+  rgx-burst:
+    description: Apply 50 slot writes in one tick to the open screen
+    usage: /rgx-burst
+  rgx-advance:
+    description: Advance shared live revision by one
+    usage: /rgx-advance
+  rgx-sessions:
+    description: Print open-screen session count (server console + chat)
+    usage: /rgx-sessions
